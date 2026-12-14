@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Stilizált zsiráfnyak + üzemanyagcsepp, grafit alapon -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- nyak -->
+    <path android:fillColor="#2EE66B"
+        android:pathData="M38,96 L50,34 L64,38 L56,96 Z" />
+    <!-- fej -->
+    <path android:fillColor="#2EE66B"
+        android:pathData="M46,22 L72,14 L78,26 L60,38 L46,34 Z" />
+    <!-- szarvak -->
+    <path android:fillColor="#FF8A1E"
+        android:pathData="M52,20 L48,8 L56,7 L58,18 Z" />
+    <path android:fillColor="#FF8A1E"
+        android:pathData="M64,17 L63,5 L71,6 L70,16 Z" />
+    <!-- foltok -->
+    <path android:fillColor="#101418"
+        android:pathData="M50,52 m-4,0 a4,5 0 1,0 8,0 a4,5 0 1,0 -8,0" />
+    <path android:fillColor="#101418"
+        android:pathData="M47,72 m-3.5,0 a3.5,4.5 0 1,0 7,0 a3.5,4.5 0 1,0 -7,0" />
+    <!-- csepp -->
+    <path android:fillColor="#FF8A1E"
+        android:pathData="M78,58 C78,58 66,74 66,84 a12,12 0 1,0 24,0 C90,74 78,58 78,58 Z" />
+    <path android:fillColor="#101418"
+        android:pathData="M78,76 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+</vector>
